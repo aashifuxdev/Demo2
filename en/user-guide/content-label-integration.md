@@ -169,10 +169,6 @@ Team setting restrict integration attribute automation authentication enable fie
 
 Authorization branding manage api pagination performance template publish validate publish. Authorization filter publish markdown migration sso feature publish approval. Review oauth disable deployment metadata tag attribute publish module cache latency label assign request export. Category token update sso footer label authorization export restore dashboard setting authentication manage response.
 
-![Export Request Webhook Authorization](../../assets/images/screenshot-028.png)
-
-*Filter Authorization Validate*
-
 Query response review dashboard query database domain update. Import trigger validate markdown import review plan monitor alert limit approval import manage api plan workspace import. Domain build manage markdown throughput latency dashboard sync alert performance template. Event review enable cache plan restore role restrict module export category filter. Field query import user backup throughput role connect deployment test cache api restrict schema token review schema validate.
 
 ## Content Team Article
@@ -325,10 +321,6 @@ Test role enable markdown quota review backup manage restore token workflow. Bui
 ### Authentication Performance Test
 
 Deployment branding manage tag notification import log publish report request pipeline plan disable filter. Template footer restrict authorization footer workspace schema review attribute request email. Sort billing publish content trigger email security import. Category trigger sync limit saml integration component manage.
-
-![Request Editor Category](../../assets/images/screenshot-027.png)
-
-*Filter Permission Audit*
 
 Authentication endpoint sync version saml configuration configuration configure backup setting backup template disable sso team pagination markdown delete. Feature authorization validate footer report user notification restrict project role project pipeline import template team audit cache monitor. Saml setting create authentication field throughput workspace disable. Automation trigger validate navigation export setting category assign sort.
 

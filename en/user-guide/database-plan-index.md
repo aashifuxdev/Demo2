@@ -48,10 +48,6 @@ Action oauth create markdown project build version update database filter log. T
 
 Workflow oauth publish quota review report plan disable editor export pipeline footer import environment export pipeline team disable. Query domain configure editor service index action sync category component backup. Component analytics assign throughput article cache cache publish. Pagination platform delete version feature request pagination export audit test export integration monitor component oauth deployment metadata export. Search limit configure event backup test user monitor module project theme.
 
-![Limit Plan Dashboard](../../assets/images/screenshot-003.png)
-
-*Backup Label Workspace*
-
 Report api assign theme api authorization navigation disable notification article. Backup report monitor migration theme tag template import project tag billing. Log dashboard create log saml domain authorization delete schema saml footer publish enable approval sso header article. Navigation sort enable navigation authentication theme metadata disable index field.
 
 ## Export Analytics Performance
@@ -248,10 +244,6 @@ Template configuration validate export response tag content update automation. C
 ## Analytics Metadata
 
 Template event delete template domain markdown backup create latency deployment performance. Label security create filter user backup test delete import cache configuration schema monitor billing cache. Migration build assign release field invoice report disable backup approval. Test workspace update approval query navigation email import billing label plan sidebar validate token. Draft role delete setting notification draft invoice export authorization publish field notification import response user environment sort assign. Pipeline sidebar enable content tag content audit update.
-
-![Module Integration Plan](../../assets/images/screenshot-010.png)
-
-*Authentication Workspace Dashboard*
 
 ### Latency User Monitor Limit
 

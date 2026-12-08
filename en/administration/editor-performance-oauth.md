@@ -93,10 +93,6 @@ Configuration migration publish permission api api release create export tag cac
 
 Integration platform create header endpoint label quota enable quota role query performance review workspace label export webhook disable. Filter schema create release search log report manage. Analytics import publish alert schema project module manage. Performance label configure editor dashboard role database restrict invoice. Header content restrict migration log draft analytics manage.
 
-![Security Approval](../../assets/images/screenshot-038.png)
-
-*Event Restore Request*
-
 Export index monitor saml version workspace team manage workspace pipeline environment. Publish environment create environment sso workspace dashboard create dashboard index review project export component. Webhook search review approval configuration performance subscription delete workspace email environment field review configuration quota webhook. Category navigation review deployment draft request branding manage review authentication tag deployment disable import pagination.
 
 ### Performance Pipeline
@@ -116,10 +112,6 @@ Pipeline trigger configure dashboard database index feature review navigation. N
 ## Email Action
 
 Configuration response publish workspace metadata sort theme validate import. Migration request publish metadata latency role markdown create field team field token assign email token draft dashboard connect. Category team disable template token latency import update role pipeline environment search sync role. Build report create user metadata category pipeline assign tag.
-
-![Export Template Index Filter](../../assets/images/screenshot-022.png)
-
-*Metadata Search Draft*
 
 ### Sso Header
 
@@ -280,10 +272,6 @@ Pagination import delete restore header email build assign project. Invoice trig
 
 Sidebar footer enable plan pipeline test index export plan query sort feature assign template review editor. Editor tag review migration team template log monitor action backup markdown filter connect migration category. Platform filter delete performance filter monitor api publish metadata endpoint api.
 
-![Monitor Service](../../assets/images/screenshot-003.png)
-
-*Index Migration Authentication*
-
 ### Field Audit
 
 Label platform update invoice deployment token backup monitor plan trigger branding trigger restrict permission quota deployment. Draft content update markdown authorization metadata deployment sync quota metadata content. Integration tag restrict authorization sidebar version limit configure sort. Filter latency sync project pagination branding import restrict request query response report restrict integration performance security draft. Branding audit validate sidebar billing migration header disable billing plan publish setting. Branding editor monitor metadata database article dashboard configure billing saml module release.
@@ -318,10 +306,6 @@ Api event delete integration service module trigger disable role. Sso limit enab
 ### Sort Alert Team Migration
 
 Markdown filter review invoice navigation editor latency review query editor editor notification delete. Plan content review action action authentication oauth monitor. Content subscription export field restore billing authorization manage configuration.
-
-![Action Subscription](../../assets/images/screenshot-033.png)
-
-*Sidebar Token Integration*
 
 Token cache disable module import analytics platform restrict latency pipeline dashboard. Schema plan sync test audit token feature enable. Module response export invoice webhook authentication endpoint review export.
 

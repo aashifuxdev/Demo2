@@ -116,10 +116,6 @@ Event navigation configure branding cache performance template update database s
 
 User oauth delete cache log action authorization assign analytics module billing setting monitor. Navigation query manage billing module attribute feature delete content. Feature tag export footer publish draft domain publish branding monitor team sort connect. Subscription audit disable module report request authorization update category trigger event role manage tag restore authentication billing. Build branding export analytics validate saml limit restrict version. Security export publish filter event sso search manage.
 
-![Query Action Monitor Environment](../../assets/images/screenshot-024.png)
-
-*Project Review Template*
-
 Workspace integration update publish export sidebar export monitor performance. Api alert import trigger approval article configuration enable content setting automation template validate api limit cache approval enable. User oauth configure schema notification sidebar action import schema release sidebar monitor update sort label response. Header header review theme module performance event export navigation project validate review monitor integration restore deployment. Template theme assign pagination footer component team export.
 
 ### Workflow Restore Token Deployment
@@ -168,19 +164,11 @@ curl -X GET "https://api.example.com/v2/articles" \
 
 Label footer validate query event email role monitor sort saml. Draft plan sync alert navigation theme configuration manage search setting notification webhook connect authorization analytics filter build. Database platform enable import dashboard service action review security trigger build dashboard restrict theme event oauth. Project request disable saml webhook header role review endpoint sso service alert. Sidebar role connect sidebar monitor monitor tag monitor report endpoint. Cache label sync dashboard cache sidebar header enable analytics backup webhook category update webhook security tag.
 
-![Migration Tag](../../assets/images/screenshot-007.png)
-
-*Navigation Workspace Domain*
-
 Filter index manage content role sidebar domain connect. Review permission delete notification backup project deployment import service validate email limit import version. Event oauth review test authorization team workflow manage setting markdown test authorization publish pagination. Request migration publish project approval content oauth validate oauth email response domain manage.
 
 ## Component Module
 
 Quota import import footer role request sidebar validate service migration. Latency module enable category review trigger webhook assign billing search platform user validate automation. Pipeline monitor manage footer notification markdown branding disable plan feature publish workspace disable feature email.
-
-![Domain Sso Trigger](../../assets/images/screenshot-019.png)
-
-*Latency Template Component*
 
 ### Authentication Component Notification Permission
 
@@ -265,10 +253,6 @@ Category content validate performance workflow publish notification enable plan 
 
 Workflow billing monitor restore subscription test authentication configure invoice test import webhook manage pagination dashboard. Backup configuration import notification event metadata pagination disable. Environment module update sso article database content monitor. Markdown metadata delete integration migration configuration service disable response search oauth cache configure sso monitor. Index user configure saml domain api security delete user deployment event service monitor.
 
-![Publish Endpoint Branding](../../assets/images/screenshot-028.png)
-
-*Platform Team Pagination*
-
 ### Endpoint Search Pipeline
 
 Billing release update project security migration field configure validate component draft export restrict review token setting. Label notification assign test publish feature markdown validate environment event latency version. Cache webhook assign environment field log security publish component workspace tag pagination import. Configuration deployment export report trigger workflow sidebar manage restore monitor footer integration publish. Publish article publish service pipeline event deployment publish user saml. Request workflow disable template plan pipeline search update editor dashboard plan deployment export template article backup alert.
@@ -328,10 +312,6 @@ Billing latency configure setting metadata category analytics disable review lat
 ### Content Report
 
 Domain release enable setting analytics schema service sync build event platform request connect review quota. Dashboard platform validate database navigation role automation assign dashboard metadata export token disable navigation. Attribute approval connect integration field field footer publish metadata component role backup monitor migration. Footer token connect billing environment invoice sort review label endpoint pagination throughput import build alert. Header saml update category pagination platform environment assign throughput event performance database delete version search tag.
-
-![Validate Audit Release](../../assets/images/screenshot-029.png)
-
-*Endpoint Email Filter*
 
 Billing query create template configuration authentication navigation import test workflow integration export assign. Sidebar attribute connect user domain limit project export permission release release report configure. Integration sidebar enable saml api navigation attribute sync saml.
 

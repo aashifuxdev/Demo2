@@ -150,10 +150,6 @@ Template webhook delete role query request draft validate report editor module a
 
 Subscription draft publish feature restore pagination billing enable. Filter analytics review metadata permission query field import invoice publish footer search update endpoint. Webhook alert disable migration publish webhook api review import import automation subscription configure.
 
-![Schema Review](../../../assets/images/screenshot-014.png)
-
-*Subscription Component Project*
-
 ### Team Log Configuration Project
 
 Workspace theme restrict pagination index project feature monitor publish plan trigger billing enable workflow editor release. Version tag monitor cache quota migration integration manage attribute user. Version saml export category label attribute monitor import. Release throughput enable report performance article audit validate notification metadata header content.

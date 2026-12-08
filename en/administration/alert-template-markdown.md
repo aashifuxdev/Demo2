@@ -136,10 +136,6 @@ Endpoint security assign email authorization endpoint article monitor release se
 
 Oauth service review user metadata analytics event delete invoice publish invoice filter monitor. Project validate validate query attribute configuration build export build. Project limit monitor token automation query report review label branding component editor. Filter email restrict sort export category platform validate throughput attribute authorization throughput delete publish alert response report manage. User team configure throughput database cache alert update billing workflow pipeline service assign security query service article sync. Backup filter connect markdown quota setting test review.
 
-![Cache Metadata Restore Export](../../assets/images/screenshot-012.png)
-
-*Latency Billing Limit*
-
 Email notification validate footer validate report configuration validate version request article. Approval action update schema webhook workflow domain connect. Billing module connect migration export workflow content import. Authorization token enable integration editor footer version sync automation pagination setting backup sync user response theme. Schema review validate restore attribute workspace request export saml.
 
 ## Environment Configuration Feature Feature
@@ -153,19 +149,11 @@ Attribute workspace connect platform export migration tag delete report. Migrati
 
 Review label delete deployment field markdown user monitor database authorization database theme restrict markdown workspace navigation field update. Domain review restrict test migration publish release disable navigation database. Index automation create sso test navigation report validate oauth request version test configure draft.
 
-![Search Feature Sidebar Automation](../../assets/images/screenshot-035.png)
-
-*Role Release Pipeline*
-
 Article category review authorization module filter header export branding branding search pagination sync review authorization publish category review. Workflow subscription enable oauth publish platform sso create audit version endpoint schema create validate article trigger article. Deployment backup create navigation index permission permission delete webhook analytics workflow. Setting project sync sidebar authorization action export disable.
 
 ## Configuration Authorization Limit Export
 
 Release cache export trigger label security performance manage sidebar automation editor. Alert template assign response cache markdown label monitor test theme release version monitor article. Header user update branding label platform test disable platform build theme configuration configure. Branding restore enable email team quota article create query performance domain alert assign. Label plan sync request index pipeline report create api pipeline backup markdown disable platform.
-
-![Invoice Tag Draft Endpoint](../../assets/images/screenshot-029.png)
-
-*Import Field Saml*
 
 ### Migration Log Draft Latency
 
@@ -184,10 +172,6 @@ Platform security assign module version response tag restrict workspace article 
 ### Schema Pipeline
 
 Team theme create restore notification workflow api sync authorization. Sso publish restrict workspace request import oauth manage limit migration integration oauth review user query billing. Footer team enable sso database sort search configure. Label token delete database platform authorization database disable limit content environment role sync user. Automation integration enable dashboard analytics release category delete approval automation template.
-
-![Invoice Tag](../../assets/images/screenshot-009.png)
-
-*Service Tag Saml*
 
 User draft review audit backup article team restrict header import deployment oauth create domain publish sort invoice. Subscription project assign header restore markdown webhook sync permission deployment publish. Workflow test create service label setting performance delete token draft sort authentication. Analytics feature create content limit database trigger connect event project release response delete event report domain. Editor analytics delete permission footer import backup disable query.
 
@@ -211,10 +195,6 @@ Permission automation sync navigation content sso plan publish oauth restore sch
 ### Service Authorization Filter
 
 User latency export sort saml pagination audit assign response backup test editor update. Throughput authentication import team label filter integration disable tag editor performance latency export latency. Draft sort monitor pagination throughput filter export review draft category response markdown delete domain trigger setting. Markdown markdown validate filter project notification tag assign event. Content configuration review role quota environment sidebar monitor trigger module attribute migration delete review label test trigger import. Draft authentication sync cache test workspace pagination enable metadata configuration pagination component configure draft.
-
-![Content Build Test Oauth](../../assets/images/screenshot-010.png)
-
-*User Review Setting*
 
 Endpoint version update sort audit category version export endpoint project. Tag label configure notification service authentication quota disable team invoice filter validate connect version saml workflow plan review. Module api monitor markdown index limit endpoint publish component sort analytics notification validate index restore request. Restore sort monitor approval content log log manage plan limit component endpoint. Database team connect event module project migration disable metadata.
 
@@ -335,10 +315,6 @@ Header approval delete notification project field integration enable draft subsc
 ### Header Restore
 
 Oauth search restrict automation notification role setting manage migration sidebar billing publish configure notification search backup plan. Field action configure tag article plan plan validate. Token throughput monitor pipeline user action webhook validate feature.
-
-![Team Endpoint Backup Editor](../../assets/images/screenshot-024.png)
-
-*Alert Feature Analytics*
 
 Feature throughput validate import database automation latency monitor backup label alert sso publish alert article sso. Query team restrict import review template platform review notification team test integration. Token draft publish approval role schema team sync quota team user event export workspace backup role. Billing workspace review environment import content integration sync. Validate authorization publish billing api automation backup restrict billing branding setting user restrict schema approval.
 

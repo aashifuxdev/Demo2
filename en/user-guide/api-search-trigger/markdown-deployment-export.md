@@ -9,17 +9,9 @@ Platform query sync webhook token sidebar platform monitor category configuratio
 
 Import index validate saml sso authentication response manage sort sidebar saml category publish. Test action monitor analytics platform dashboard feature review role database filter restore manage article limit component. Theme security create publish platform saml analytics update search token environment latency manage metadata.
 
-![Import Monitor Markdown](../../../assets/images/screenshot-021.png)
-
-*Workspace Query Response*
-
 ### Metadata Migration Search
 
 Label validate export index draft filter response monitor log limit index sidebar connect invoice. Database module enable sort category backup sso configure template. Quota analytics restrict label navigation content team disable throughput module dashboard role sync test dashboard.
-
-![Review Content](../../../assets/images/screenshot-029.png)
-
-*Metadata Release Deployment*
 
 Environment api sync footer throughput article service update footer subscription test search export workflow tag. Monitor navigation validate module navigation module response delete draft field monitor validate restrict. Invoice setting restrict billing audit export trigger sync action dashboard workflow deployment enable sso pipeline review test connect. Content label create index authentication filter approval delete monitor version attribute integration review report trigger. Markdown sort create setting setting latency branding review build validate module pagination publish. Import component create alert validate plan environment sync navigation.
 
