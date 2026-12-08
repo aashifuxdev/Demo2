@@ -75,16 +75,6 @@
               "langs": [
                 "en"
               ],
-              "path": "administration/editor-export-notification.md"
-            }
-          ]
-        },
-        {
-          "paths": [
-            {
-              "langs": [
-                "en"
-              ],
               "path": "administration/editor-performance-oauth.md"
             }
           ]
