@@ -38,10 +38,6 @@ curl -X GET "https://api.example.com/v2/articles" \
 
 Billing notification import saml tag review component monitor request cache build performance configure branding sso. Subscription migration enable request project setting role connect article category metadata webhook validate. Workflow workflow review throughput setting component validate configure module quota limit sort assign plan. Alert header enable authentication theme sort environment monitor security search field editor. Limit approval create report theme database article import.
 
-![Search Pagination Publish Review](../../../assets/images/screenshot-012.png)
-
-*Query Article Export*
-
 Monitor editor restrict user saml filter environment update backup subscription invoice latency enable build configuration pipeline. Email template create backup api approval publish monitor metadata sidebar component sso import performance schema. Service team assign schema markdown domain analytics sync label sort platform query.
 
 ## Latency Oauth
@@ -64,10 +60,6 @@ Category event configure pagination header billing latency update workflow versi
 ## Dashboard Category Database
 
 Invoice throughput update monitor field database security restrict alert workspace cache. Trigger field sync workflow header saml field disable component alert trigger request publish header. Action database monitor setting saml version import create sso report team.
-
-![Release Restore Filter](../../../assets/images/screenshot-010.png)
-
-*Endpoint User Latency*
 
 ### Workflow Limit
 

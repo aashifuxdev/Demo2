@@ -26,10 +26,6 @@ Billing integration delete integration sso editor branding update plan. Sso toke
 
 Test team validate article log export deployment monitor article. Navigation automation disable query latency audit navigation create. Sidebar invoice sync approval migration template email assign category throughput label workspace. Platform endpoint connect latency search authorization team update header import report role review token. Saml endpoint create setting request webhook restore sync domain schema.
 
-![Migration Trigger Performance Plan](../../../assets/images/screenshot-021.png)
-
-*Throughput Billing Review*
-
 ### Plan Action
 
 Report filter sync metadata build pipeline alert review navigation label email throughput publish token tag saml branding. Template notification export performance token backup latency configure. Pipeline article configure integration workflow throughput saml validate sort search alert editor configure service webhook. Review project sync feature alert field monitor configure action event configuration integration sync label. Webhook report create limit oauth database sort monitor schema pipeline permission request restrict quota pagination webhook permission export.

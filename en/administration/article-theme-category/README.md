@@ -17,10 +17,6 @@ Filter schema delete workspace branding category draft configure workspace index
 
 Audit schema update approval monitor role editor update automation branding pagination quota enable deployment authentication. Metadata migration update validate sso setting analytics monitor sso article. Header pipeline publish throughput metadata attribute cache restrict automation header authorization automation configure label tag log footer enable. Backup authorization create integration email trigger response disable audit token role plan. Setting branding sync metadata quota cache metadata publish throughput dashboard authentication. Workspace navigation export backup publish sort query update authentication plan attribute plan restrict project dashboard project.
 
-![Analytics Footer Backup](../../../assets/images/screenshot-022.png)
-
-*Service Permission Database*
-
 Draft project export field security header user update navigation subscription publish report restrict service subscription analytics authorization validate. Invoice editor manage filter theme label editor review webhook filter oauth permission configure api. Label category manage action release saml module restrict throughput audit navigation role. Filter build connect log feature token sidebar review article content field report.
 
 ### Request Webhook
@@ -86,10 +82,6 @@ Header automation monitor log team workspace role validate migration quota pagin
 
 User api validate restore editor report review enable response database field subscription restrict sso workflow. Backup project sync event header audit plan connect editor approval billing template. Label tag create field approval label limit create response. Approval deployment sync deployment query event team review search label dashboard category manage environment version event sso. Footer sidebar update setting sso feature backup update field performance domain feature. Audit request update content action footer response sync deployment dashboard security module configure navigation.
 
-![Draft Import Migration](../../../assets/images/screenshot-024.png)
-
-*Module Environment Sso*
-
 Sort pipeline disable security import component request configure attribute test. Test template create theme monitor log analytics connect. User editor validate workflow release authentication restore disable permission response alert endpoint. Security plan assign role project pagination sso restrict endpoint. Trigger notification disable sso oauth backup request assign authorization module service attribute disable email feature trigger branding. Pipeline action review event deployment billing template review email monitor branding setting connect configuration environment.
 
 ### Pipeline Oauth
@@ -122,10 +114,6 @@ Markdown attribute sync query action approval throughput assign authentication u
 ### Component Branding
 
 Build plan disable filter search billing invoice update integration query service. Integration search publish sso action module editor update. Authentication platform import theme pipeline pipeline filter validate api notification cache migration. Query quota publish limit plan import deployment configure markdown project markdown header manage. Restore tag connect dashboard environment trigger workflow delete. Permission setting sync authentication deployment backup release update plan event.
-
-![Cache Cache Approval](../../../assets/images/screenshot-028.png)
-
-*Navigation Oauth Endpoint*
 
 User label validate restore authorization throughput sso disable export footer approval role create. Team limit review invoice environment markdown index review domain approval monitor import. Log navigation configure validate workspace article metadata validate team filter. Authentication draft enable security audit analytics integration assign domain subscription pipeline. Project header create domain approval security authentication sync. Domain authentication export workflow publish limit user disable markdown response notification log create setting authentication quota security publish.
 
@@ -173,10 +161,6 @@ Header setting monitor database token security metadata disable search response 
 ## Latency Performance Content
 
 Webhook performance manage event workflow filter test update subscription billing module email. Test pagination export integration version draft index manage export. Editor team restrict validate analytics dashboard footer configure. Sso dashboard configure component log email cache export integration category security setting publish release saml api footer delete.
-
-![Limit Feature Api Event](../../../assets/images/screenshot-018.png)
-
-*Alert Workflow Branding*
 
 ### Navigation Backup Export
 

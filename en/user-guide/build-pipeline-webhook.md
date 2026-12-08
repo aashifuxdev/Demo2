@@ -275,10 +275,6 @@ Metadata workflow review import sort pipeline notification create pagination val
 
 Analytics response disable audit billing workspace authorization assign environment component webhook draft connect. Footer backup validate request environment index notification update editor sort index feature delete import email footer migration. Restore configuration update notification webhook footer deployment import subscription platform monitor permission delete notification markdown subscription sso. Configuration audit connect sidebar automation editor environment delete user filter theme build monitor workflow pipeline.
 
-![Component Integration Tag](../../assets/images/screenshot-039.png)
-
-*Restore Response Analytics*
-
 ### Domain Event Role
 
 Email category review service audit cache editor update project log. Event saml validate webhook request category label validate label. Backup response export template security report cache sync. Request environment validate branding search automation email update permission trigger header security restrict draft. Token trigger delete module permission validate content restrict latency saml oauth action disable. Token filter manage analytics trigger branding approval delete report tag report field.

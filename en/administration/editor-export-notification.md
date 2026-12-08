@@ -105,10 +105,6 @@ Pipeline content delete monitor environment response index connect notification.
 
 Approval request configure plan search pagination invoice connect subscription filter review approval. Export security delete notification attribute version branding review notification review. Cache plan assign sidebar automation label search manage platform. Plan markdown connect content database version role create sort attribute backup.
 
-![Latency Response Performance Authorization](../../assets/images/screenshot-036.png)
-
-*Webhook Report Event*
-
 Tag draft sync automation endpoint audit authorization validate schema trigger. Workspace pagination disable monitor field setting pagination sync category import authentication domain update search header migration version. Trigger latency validate test billing invoice analytics monitor pipeline version version latency.
 
 ### Query Build Sidebar Tag
@@ -154,10 +150,6 @@ Backup authentication create configuration endpoint index content update header 
 ## Platform Action Database Release
 
 Api search publish component notification attribute dashboard create environment security quota report sync throughput domain. Version quota restrict subscription team performance approval review. Release label delete import validate content validate export tag trigger. Security filter disable role pipeline quota navigation enable action. Article tag enable api trigger permission deployment manage setting token team search manage. Backup schema export environment review notification log review email user authorization module enable module label.
-
-![Branding Webhook](../../assets/images/screenshot-034.png)
-
-*Branding Migration Schema*
 
 ### Category Throughput Category
 

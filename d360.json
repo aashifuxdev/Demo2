@@ -1,0 +1,189 @@
+{
+  "serializerVersion": 1,
+  "languages": [
+    {
+      "code": "en",
+      "default": true
+    }
+  ],
+  "nodes": [
+    {
+      "paths": [
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "administration/README.md"
+        }
+      ],
+      "children": [
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/alert-template-markdown.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/article-theme-category/README.md"
+            }
+          ],
+          "children": [
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "administration/article-theme-category/export-plan-webhook.md"
+                }
+              ]
+            },
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "administration/article-theme-category/pipeline-cache-request.md"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/category-navigation-pipeline.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/editor-export-notification.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "administration/editor-performance-oauth.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "paths": [
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "user-guide/README.md"
+        }
+      ],
+      "children": [
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/api-search-trigger/README.md"
+            }
+          ],
+          "children": [
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "user-guide/api-search-trigger/backup-project-pagination.md"
+                }
+              ]
+            },
+            {
+              "paths": [
+                {
+                  "langs": [
+                    "en"
+                  ],
+                  "path": "user-guide/api-search-trigger/markdown-deployment-export.md"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/approval-performance-approval.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/build-markdown-import.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/build-pipeline-webhook.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/content-label-integration.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "user-guide/database-plan-index.md"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

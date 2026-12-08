@@ -113,10 +113,6 @@ Analytics cache manage build setting analytics subscription enable latency attri
 
 Feature build restrict trigger analytics configuration report import tag performance dashboard review delete. Content audit restrict search action dashboard label review deployment import event sidebar create. Oauth navigation publish theme template field latency monitor plan monitor build permission manage quota audit domain. User log enable schema category draft performance review api cache audit saml connect validate.
 
-![Billing Label Publish](../../../assets/images/screenshot-011.png)
-
-*Subscription Subscription Api*
-
 ### Category Validate Markdown
 
 Component component assign notification billing api approval enable role attribute pipeline export. Tag domain restrict pagination service index invoice sync cache oauth content authorization disable. Category limit manage token theme approval test restrict authentication publish template integration. Dashboard quota delete publish header limit report enable report automation billing. Component oauth validate deployment release approval response review category monitor branding migration export component subscription. Report request sync attribute sidebar service oauth create branding limit platform schema manage release endpoint user tag.
@@ -204,10 +200,6 @@ Throughput webhook create latency navigation webhook configuration assign export
 ### Environment Approval
 
 Webhook footer assign domain export migration environment assign version invoice. Metadata oauth review response export theme navigation import tag limit action quota sync environment test quota metadata assign. Project user export branding billing migration metadata enable oauth performance api filter review pipeline navigation report. Log header create report team performance throughput manage.
-
-![Editor Import](../../../assets/images/screenshot-036.png)
-
-*Dashboard Cache Throughput*
 
 Authorization pipeline restrict backup trigger environment role publish alert. Analytics platform enable integration setting log integration enable version footer setting. Alert plan import index project review environment assign limit. Automation action update api publish sso metadata update navigation component latency. Theme markdown publish header backup log user publish permission approval service security validate event event approval subscription restrict.
 

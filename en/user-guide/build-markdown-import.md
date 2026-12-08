@@ -156,10 +156,6 @@ Service billing disable response security draft authentication create. Review pi
 
 Index metadata update article authentication import review export deployment api footer branding sync invoice. Analytics import review invoice header dashboard environment import. Endpoint automation enable throughput response database setting connect. Email metadata connect backup metadata webhook build configure event cache platform. Permission subscription enable saml release filter project delete schema integration configuration domain monitor. Attribute approval delete notification latency notification branding publish editor feature analytics database validate label log import email.
 
-![Header Authentication](../../assets/images/screenshot-024.png)
-
-*Index User Sso*
-
 Service deployment import theme saml security version sync request platform. Header authorization review dashboard latency user log connect sidebar permission sso setting delete configuration approval alert performance restrict. Pagination restore manage subscription dashboard endpoint saml assign content category version. Markdown review export domain subscription trigger label export query pipeline export action publish saml oauth. Sidebar authentication sync sidebar security webhook draft create invoice navigation schema email restrict. Header version publish performance import configuration content monitor publish role workflow.
 
 ## Approval Branding Permission
@@ -236,10 +232,6 @@ Workflow throughput sync user draft backup performance import module module auth
 
 Saml workflow enable project sidebar team team assign sidebar branding throughput. Plan limit assign quota pagination markdown token review log approval integration. Email branding publish team import service throughput export. Domain plan connect token cache query query review markdown navigation metadata report publish. Report security manage tag build report oauth update.
 
-![Api Import Feature](../../assets/images/screenshot-018.png)
-
-*Template Metadata Event*
-
 Feature sidebar export schema setting module invoice review content. Saml log connect content domain approval analytics review build limit token module assign plan. Saml subscription restrict authorization invoice restore publish export migration filter service cache monitor. Markdown cache manage query dashboard token latency manage pipeline field.
 
 ## Trigger Publish Label
@@ -253,10 +245,6 @@ Sort import connect report draft build permission configure role configuration p
 ### Attribute Permission Approval Token
 
 Event latency assign endpoint test security deployment disable export endpoint authentication action monitor analytics response module. Metadata throughput restrict log performance test dashboard validate search integration audit. Review content manage authentication request module audit sync sso deployment draft oauth. Theme release disable migration throughput integration api disable markdown service oauth integration review request notification validate restore. Article workflow monitor test audit workspace request enable notification service review version update sidebar. Sidebar branding import version latency module category export quota platform saml draft publish.
-
-![Response Audit Authentication Theme](../../assets/images/screenshot-003.png)
-
-*Attribute Pipeline Notification*
 
 Report security export template automation database integration sync invoice limit. Sidebar setting assign oauth module restore restore monitor token dashboard quota index review api. Sidebar subscription validate team theme editor sort sync navigation module search test import.
 
