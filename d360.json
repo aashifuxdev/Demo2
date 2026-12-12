@@ -4,6 +4,15 @@
     {
       "code": "en",
       "default": true
+    },
+    {
+      "code": "fr"
+    },
+    {
+      "code": "de"
+    },
+    {
+      "code": "es"
     }
   ],
   "nodes": [
@@ -11,7 +20,10 @@
       "paths": [
         {
           "langs": [
-            "en"
+            "en",
+            "fr",
+            "de",
+            "es"
           ],
           "path": "administration/README.md"
         }
@@ -21,7 +33,10 @@
           "paths": [
             {
               "langs": [
-                "en"
+                "en",
+                "fr",
+                "de",
+                "es"
               ],
               "path": "administration/alert-template-markdown.md"
             }
@@ -31,7 +46,10 @@
           "paths": [
             {
               "langs": [
-                "en"
+                "en",
+                "fr",
+                "de",
+                "es"
               ],
               "path": "administration/article-theme-category/README.md"
             }
@@ -41,7 +59,10 @@
               "paths": [
                 {
                   "langs": [
-                    "en"
+                    "en",
+                    "fr",
+                    "de",
+                    "es"
                   ],
                   "path": "administration/article-theme-category/export-plan-webhook.md"
                 }
@@ -51,7 +72,10 @@
               "paths": [
                 {
                   "langs": [
-                    "en"
+                    "en",
+                    "fr",
+                    "de",
+                    "es"
                   ],
                   "path": "administration/article-theme-category/pipeline-cache-request.md"
                 }
@@ -63,7 +87,10 @@
           "paths": [
             {
               "langs": [
-                "en"
+                "en",
+                "fr",
+                "de",
+                "es"
               ],
               "path": "administration/category-navigation-pipeline.md"
             }
@@ -73,7 +100,10 @@
           "paths": [
             {
               "langs": [
-                "en"
+                "en",
+                "fr",
+                "de",
+                "es"
               ],
               "path": "administration/editor-export-notification.md"
             }
@@ -83,7 +113,10 @@
           "paths": [
             {
               "langs": [
-                "en"
+                "en",
+                "fr",
+                "de",
+                "es"
               ],
               "path": "administration/editor-performance-oauth.md"
             }
@@ -95,7 +128,10 @@
       "paths": [
         {
           "langs": [
-            "en"
+            "en",
+            "fr",
+            "de",
+            "es"
           ],
           "path": "user-guide/README.md"
         }
@@ -105,7 +141,10 @@
           "paths": [
             {
               "langs": [
-                "en"
+                "en",
+                "fr",
+                "de",
+                "es"
               ],
               "path": "user-guide/api-search-trigger/README.md"
             }
@@ -115,7 +154,10 @@
               "paths": [
                 {
                   "langs": [
-                    "en"
+                    "en",
+                    "fr",
+                    "de",
+                    "es"
                   ],
                   "path": "user-guide/api-search-trigger/backup-project-pagination.md"
                 }
@@ -125,7 +167,10 @@
               "paths": [
                 {
                   "langs": [
-                    "en"
+                    "en",
+                    "fr",
+                    "de",
+                    "es"
                   ],
                   "path": "user-guide/api-search-trigger/markdown-deployment-export.md"
                 }
@@ -137,7 +182,10 @@
           "paths": [
             {
               "langs": [
-                "en"
+                "en",
+                "fr",
+                "de",
+                "es"
               ],
               "path": "user-guide/approval-performance-approval.md"
             }
@@ -147,7 +195,10 @@
           "paths": [
             {
               "langs": [
-                "en"
+                "en",
+                "fr",
+                "de",
+                "es"
               ],
               "path": "user-guide/build-markdown-import.md"
             }
@@ -157,7 +208,10 @@
           "paths": [
             {
               "langs": [
-                "en"
+                "en",
+                "fr",
+                "de",
+                "es"
               ],
               "path": "user-guide/build-pipeline-webhook.md"
             }
@@ -167,7 +221,10 @@
           "paths": [
             {
               "langs": [
-                "en"
+                "en",
+                "fr",
+                "de",
+                "es"
               ],
               "path": "user-guide/content-label-integration.md"
             }
@@ -177,7 +234,10 @@
           "paths": [
             {
               "langs": [
-                "en"
+                "en",
+                "fr",
+                "de",
+                "es"
               ],
               "path": "user-guide/database-plan-index.md"
             }
